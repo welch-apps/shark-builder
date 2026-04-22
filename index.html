@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Build-a-Shark</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell" aria-label="Build-a-Shark game">
+      <section class="hud" aria-label="Game progress">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <h1>Build-a-Shark</h1>
+            <p>Design your shark, then chase down fish for points.</p>
+          </div>
+        </div>
+
+        <div class="progress" aria-label="Game status and stat badges">
+          <div class="level-card">
+            <span id="levelNumber">Designer</span>
+            <strong id="levelName">Choose your shark parts</strong>
+          </div>
+          <div class="badges" aria-label="Shark stats">
+            <span class="badge" id="badge0">Speed</span>
+            <span class="badge" id="badge1">Turn</span>
+            <span class="badge" id="badge2">Sense</span>
+            <span class="badge" id="badge3">Strike</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="restartButton" type="button">Restart</button>
+        </div>
+      </section>
+
+      <section class="play-area" aria-label="Ocean game area">
+        <canvas id="bgCanvas" width="1280" height="720" aria-hidden="true"></canvas>
+        <canvas id="gameCanvas" width="1280" height="720" aria-label="Interactive shark ocean"></canvas>
+
+        <div class="lesson-panel" role="status" aria-live="polite">
+          <strong id="lessonTitle">Shark Designer</strong>
+          <p id="lessonText">Choose a body, snout, tail, and habitat. Each choice changes how your shark hunts.</p>
+        </div>
+
+        <div class="end-banner" id="endBanner" hidden>
+          <strong id="endTitle">Hunt complete!</strong>
+          <p id="endMessage">Your shark chased fish all across the bay.</p>
+          <button id="playAgainButton" type="button">Play again</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>
